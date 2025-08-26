@@ -1,0 +1,4 @@
+rootProject.name = 'boot-microservice'
+include 'AuthMicroService'
+include 'UserMicroService'
+include 'ConfigServer'
